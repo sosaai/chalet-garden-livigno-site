@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2863" height="1602" viewBox="0 0 2863 1602" role="img" aria-labelledby="title desc">
+  <title id="title">Chalet Garden Livigno logo on warm white</title>
+  <desc id="desc">Elegant alpine chalet logo on warm white with charcoal lettering, gold roof, mountain line, and leaf detail.</desc>
+  <defs>
+    <style>
+      .paper { fill: #faf7f0; }
+      .charcoal { fill: none; stroke: #303033; stroke-linecap: round; stroke-linejoin: round; }
+      .gold-line { fill: none; stroke: #b58a2c; stroke-linecap: round; stroke-linejoin: round; }
+      .gold-fill { fill: #b58a2c; }
+      .dark-fill { fill: #303033; }
+      .main-word {
+        fill: #303033;
+        font-family: Georgia, "Times New Roman", serif;
+        font-weight: 400;
+        text-anchor: middle;
+      }
+      .gold-word {
+        fill: #b58a2c;
+        font-family: Georgia, "Times New Roman", serif;
+        font-weight: 400;
+        text-anchor: middle;
+      }
+      .small-word {
+        fill: #303033;
+        font-family: Georgia, "Times New Roman", serif;
+        font-weight: 400;
+        text-anchor: middle;
+      }
+    </style>
+  </defs>
+
+  <rect class="paper" width="2863" height="1602"/>
+
+  <g aria-hidden="true">
+    <path class="charcoal" stroke-width="20" d="M383 635 L666 382 L716 420 L954 206 L1031 281 L1102 247 L1497 613"/>
+    <path class="gold-line" stroke-width="27" d="M461 661 L1053 439 L1644 661"/>
+    <path class="gold-line" stroke-width="14" d="M572 677 L1053 494 L1534 677"/>
+    <rect class="dark-fill" x="981" y="578" width="41" height="41"/>
+    <rect class="dark-fill" x="1045" y="578" width="41" height="41"/>
+    <rect class="dark-fill" x="981" y="643" width="41" height="41"/>
+    <rect class="dark-fill" x="1045" y="643" width="41" height="41"/>
+    <path class="gold-line" stroke-width="15" d="M1650 694 C1720 646 1771 590 1809 513"/>
+    <path class="gold-line" stroke-width="15" d="M1667 687 C1646 613 1647 565 1671 511"/>
+    <path class="gold-line" stroke-width="15" d="M1716 651 C1775 633 1827 620 1886 590"/>
+    <path class="gold-fill" d="M1811 513 C1877 449 1929 421 1987 404 C1965 472 1909 531 1811 513 Z"/>
+    <path class="gold-fill" d="M1716 651 C1781 638 1840 649 1904 685 C1835 708 1774 695 1716 651 Z"/>
+    <path class="gold-fill" d="M1669 613 C1628 565 1613 515 1627 458 C1674 512 1685 562 1669 613 Z"/>
+    <line class="gold-line" x1="417" y1="745" x2="2446" y2="745" stroke-width="7"/>
+    <path class="gold-fill" d="M1432 718 L1452 745 L1432 773 L1411 745 Z"/>
+  </g>
+
+  <text class="main-word" x="1431.5" y="943" font-size="205" letter-spacing="72">CHALET</text>
+  <text class="gold-word" x="1431.5" y="1117" font-size="146" letter-spacing="70">GARDEN</text>
+
+  <g aria-hidden="true">
+    <line class="gold-line" x1="489" y1="1228" x2="2446" y2="1228" stroke-width="6"/>
+    <path class="gold-fill" d="M1432 1200 L1452 1228 L1432 1255 L1411 1228 Z"/>
+    <line class="gold-line" x1="454" y1="1325" x2="716" y2="1325" stroke-width="5"/>
+    <line class="gold-line" x1="2147" y1="1325" x2="2409" y2="1325" stroke-width="5"/>
+  </g>
+  <text class="small-word" x="1431.5" y="1356" font-size="70" letter-spacing="42">LIVIGNO</text>
+</svg>

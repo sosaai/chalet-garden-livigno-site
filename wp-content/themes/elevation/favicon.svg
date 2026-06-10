@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="32px" height="32px"><svg width="32px" height="32px" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>favicon</title>
+    <g id="SvgjsG1034" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="SvgjsG1033" transform="translate(0.000000, 4.000000)" fill="#00061A">
+            <path d="M27.7093321,13.8476786 L31.8414724,17.9802023 L23.5937789,17.9632318 L27.7093321,13.8476786 Z M13.8113109,0 L23.3684649,9.55735654 L20.4099301,12.5158913 L13.6364081,5.74131783 L11.166836,8.21088998 L17.9407133,14.9851082 L14.9807643,17.9450572 L8.01213685,10.9759588 L5.5425647,13.445531 L10.0515229,17.9556638 L4.13233203,17.943643 L1.16621497e-12,13.8113109 L13.8113109,0 Z" id="SvgjsPath1032"></path>
+            <polygon id="SvgjsPolygon1031" transform="translate(25.537373, 18.020802) rotate(-45.000000) translate(-25.537373, -18.020802) " points="21.0373731 13.5208021 29.9601142 13.598061 30.0373731 22.5208021"></polygon>
+        </g>
+    </g>
+</svg><style>@media (prefers-color-scheme: light) { :root { filter: none; } }
+@media (prefers-color-scheme: dark) { :root { filter: none; } }
+</style></svg>
